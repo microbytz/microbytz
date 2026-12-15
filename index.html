@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Microbytz — an independent studio building small, sharp tools. Animation, 3D sculpting, browsing and search apps for Android, plus free web utilities."
+    />
+    <link rel="icon" type="image/png" href="assets/prism-icon.png" />
+    <title>Microbytz — small, sharp tools</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="constellation" aria-hidden="true"></canvas>
+
+    <header class="nav">
+      <a class="wordmark" href="#top">micro<span>bytz</span></a>
+      <nav>
+        <a href="#apps">Apps</a>
+        <a href="#web">Web tools</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-inner reveal">
+          <p class="eyebrow">independent software studio</p>
+          <h1>Small, sharp tools<span class="dot">.</span></h1>
+          <p class="lede">
+            Microbytz builds focused apps that do one thing properly —
+            animation, sculpting, browsing, search — engineered to run
+            on your device, respect your data, and stay out of your way.
+          </p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#apps">Explore the apps</a>
+            <a class="btn ghost" href="#about">What is Microbytz?</a>
+          </div>
+        </div>
+        <div class="scroll-hint" aria-hidden="true"><span></span></div>
+      </section>
+
+      <!-- APPS -->
+      <section id="apps" class="section">
+        <div class="section-head reveal">
+          <h2>The family</h2>
+          <p>Four Android apps. One obsession with craft.</p>
+        </div>
+
+        <div class="app-grid">
+          <article class="app-card reveal" style="--accent:#ff5c7a">
+            <div class="app-top">
+              <img src="assets/keyframe-icon.png" alt="Keyframe Studio icon" class="app-icon" />
+              <div>
+                <h3>Keyframe Studio</h3>
+                <p class="tag">Hand-drawn 2D animation</p>
+              </div>
+            </div>
+            <p class="desc">
+              A full flipbook-style animation studio in your pocket — onion
+              skinning, layers, timing control and export, built for stylus
+              and touch.
+            </p>
+            <div class="app-links">
+              <a href="https://keyframe.microbytz.xyz" class="link-arrow">Website</a>
+              <a href="https://play.google.com/store/apps/details?id=xyz.microbytz.keyframestudio" class="store-link">
+                <img src="assets/google-play-badge.png" alt="Get it on Google Play" />
+              </a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" style="--accent:#7a5cff">
+            <div class="app-top">
+              <img src="assets/nova-icon.png" alt="Nova 3D icon" class="app-icon" />
+              <div>
+                <h3>Nova 3D</h3>
+                <p class="tag">Digital sculpting studio</p>
+              </div>
+            </div>
+            <p class="desc">
+              Sculpt anywhere — dynamic topology, PBR painting and production
+              rendering, running entirely on your device. No cloud, no queue.
+            </p>
+            <div class="app-links">
+              <a href="https://nova.microbytz.xyz" class="link-arrow">Website</a>
+              <a href="https://play.google.com/store/apps/details?id=xyz.microbytz.nova" class="store-link">
+                <img src="assets/google-play-badge.png" alt="Get it on Google Play" />
+              </a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" style="--accent:#38e0c8">
+            <div class="app-top">
+              <img src="assets/prism-icon.png" alt="Prism icon" class="app-icon" />
+              <div>
+                <h3>Prism</h3>
+                <p class="tag">Browser, in full spectrum</p>
+              </div>
+            </div>
+            <p class="desc">
+              A hardened Android browser with tracker blocking, video PiP,
+              a live performance panel and a start page you actually control.
+            </p>
+            <div class="app-links">
+              <a href="https://prism.microbytz.xyz" class="link-arrow">Website</a>
+              <a href="https://play.google.com/store/apps/details?id=xyz.microbytz.prism" class="store-link">
+                <img src="assets/google-play-badge.png" alt="Get it on Google Play" />
+              </a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" style="--accent:#4f8cff">
+            <div class="app-top">
+              <img src="assets/issac-icon.png" alt="Isaac icon" class="app-icon" />
+              <div>
+                <h3>Isaac</h3>
+                <p class="tag">Search that answers</p>
+              </div>
+            </div>
+            <p class="desc">
+              An answer engine — instant zero-click widgets, deep result
+              control and an AI research mode. Stop digging, start knowing.
+            </p>
+            <div class="app-links">
+              <a href="https://issac.microbytz.xyz" class="link-arrow">Website</a>
+              <a href="https://play.google.com/store/apps/details?id=issac.microbytz.xyz" class="store-link">
+                <img src="assets/google-play-badge.png" alt="Get it on Google Play" />
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- WEB TOOLS -->
+      <section id="web" class="section">
+        <div class="section-head reveal">
+          <h2>On the web</h2>
+          <p>Free utilities that run in your browser — nothing to install.</p>
+        </div>
+        <div class="web-list">
+          <a class="web-row reveal" href="https://issacsearch.microbytz.xyz">
+            <span class="web-name">Isaac Search</span>
+            <span class="web-desc">The Isaac answer engine, on the open web</span>
+            <span class="web-go" aria-hidden="true"></span>
+          </a>
+          <a class="web-row reveal" href="https://microsheets.microbytz.xyz">
+            <span class="web-name">micro-sheets</span>
+            <span class="web-desc">A fast, minimal spreadsheet</span>
+            <span class="web-go" aria-hidden="true"></span>
+          </a>
+          <a class="web-row reveal" href="https://microviewer.microbytz.xyz">
+            <span class="web-name">micro-viewer</span>
+            <span class="web-desc">A lightweight file viewer &amp; editor</span>
+            <span class="web-go" aria-hidden="true"></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section about">
+        <div class="about-inner reveal">
+          <h2>What is Microbytz?</h2>
+          <p>
+            Microbytz is a small independent studio with a simple belief:
+            software should be <strong>small, sharp and yours</strong>.
+          </p>
+          <div class="principles">
+            <div class="principle">
+              <h4>On-device first</h4>
+              <p>Your work and your data stay on your hardware. Features that don't need a server don't get one.</p>
+            </div>
+            <div class="principle">
+              <h4>No dark patterns</h4>
+              <p>No engagement traps, no nagging account walls, no ads. You open the tool, you do the thing.</p>
+            </div>
+            <div class="principle">
+              <h4>Depth over breadth</h4>
+              <p>Each app does one job and goes deep — real performance controls, real export formats, real keyboard shortcuts.</p>
+            </div>
+            <div class="principle">
+              <h4>Feedback is a conversation</h4>
+              <p>Every app has a direct line to the studio built in. Messages land in a real inbox, and they get read.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section contact">
+        <div class="contact-inner reveal">
+          <h2>Say hello</h2>
+          <p>
+            Found a bug, have an idea, or want to follow what ships next?
+            The fastest route is the feedback channel — it goes straight to the studio.
+          </p>
+          <div class="contact-actions">
+            <a class="btn primary" href="https://microbytz-d3662.web.app/?app=microbytz">Open the feedback channel</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="wordmark small">micro<span>bytz</span></span>
+      <p>© <span id="year"></span> Microbytz. Small, sharp tools.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
